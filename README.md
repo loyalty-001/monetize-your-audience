@@ -13,10 +13,10 @@ A free creator learning hub with eight lessons and sixteen independently hosted 
 
 ## Hosting
 
-Single-file static site. No build command or package installation required.
+Live site: https://monetize-your-audience.pages.dev
 
-Existing Cloudflare Pages site: https://monetize-your-audience.pages.dev
+This repository is connected to the existing Cloudflare Pages project. Push changes to `main` to deploy automatically. Preview branch deployments are disabled.
 
-Upload `index.html` to that Pages project to deploy this version. Publishing code to this GitHub repository alone does not update a direct-upload Cloudflare Pages project. If using a new Git-connected Pages project, select `main`, leave the build command blank, and use the repository root (`/`) as the output directory.
+Single-file static site. No build command or package installation required. Cloudflare output directory and root directory are `/`.
 
 Progress is stored only in the current browser using localStorage. No backend or account is required. External fonts and video thumbnails require internet access. Embedded videos belong to their respective creators and may change availability.
